@@ -129,6 +129,7 @@ Languages and voices:
 - [korean-tts](https://github.com/ooodev/korean-tts): Korean, and Korean mixed with English.
 - [tiny-voca-ja-tsukuyomi-chan](https://huggingface.co/ayousanz/tiny-voca-ja-tsukuyomi-chan): Japanese, in Tsukuyomi-chan's voice, under that voice's own terms.
 - [tiny-voca-ja](https://github.com/gachimoto-code/tiny-voca-ja): Japanese, two voices, trained on synthetic speech only.
+- [chibi-tts](https://github.com/simulacra-inc/chibi-tts): Japanese, two voices in a 3.1 MB file, with its own model for readings and pitch accents, and a [write-up](https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/) with a demo inside.
 - [tiny-voca-zh](https://github.com/xiaoliukuailiu/tiny-voca-zh): Mandarin Chinese, two voices, trained on synthetic speech only.
 - [tiny-voca-zh](https://github.com/blue-buff/tiny-voca-zh): Chinese, with male (`M`) and female (`F`) voices and a dedicated Chinese text front end.
 - [tiny-voca-vi](https://github.com/datmt/tiny-voca-vi): Vietnamese, a Northern female voice, with rule-based text to phonemes and a [browser demo](https://huggingface.co/spaces/datmt24/tiny-voca-vi).
